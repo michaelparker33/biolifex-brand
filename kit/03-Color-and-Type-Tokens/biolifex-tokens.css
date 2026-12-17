@@ -1,0 +1,20 @@
+/* BiolifeX Labs · design tokens v1.0 */
+:root{
+  --bx-teal: #2C645E; /* BiolifeX Teal */
+  --bx-obsidian: #12191C; /* Obsidian */
+  --bx-deep-lab: #0E1417; /* Deep Lab */
+  --bx-helix-mint: #5FB3A3; /* Helix Mint */
+  --bx-vial-teal: #3F8A7E; /* Vial Teal */
+  --bx-clinical-white: #F6F8F7; /* Clinical White */
+  --bx-frost: #E3ECEA; /* Frost */
+  --bx-steel: #5B6676; /* Steel */
+  --bx-line: #DCE5E3;
+  --bx-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --bx-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bx-fw-regular: 400; --bx-fw-medium: 500; --bx-fw-semibold: 600; --bx-fw-bold: 700; --bx-fw-black: 800;
+  --bx-fs-display: 72px; --bx-fs-h1: 48px; --bx-fs-h2: 32px; --bx-fs-h3: 22px; --bx-fs-body: 16px; --bx-fs-small: 13px; --bx-fs-label: 11px;
+  --bx-ls-display: -0.04em; --bx-ls-heading: -0.025em; --bx-ls-label: 0.2em;
+  --bx-radius-sm: 6px; --bx-radius-md: 12px; --bx-radius-lg: 20px; --bx-radius-pill: 999px;
+  --bx-space-1: 4px; --bx-space-2: 8px; --bx-space-3: 12px; --bx-space-4: 16px; --bx-space-5: 24px; --bx-space-6: 32px; --bx-space-7: 48px; --bx-space-8: 64px; --bx-space-9: 96px; --bx-space-10: 128px;
+}
+/* Fonts: <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"> */

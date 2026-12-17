@@ -1,0 +1,223 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "brand": "BiolifeX Labs",
+  "version": "1.0.0",
+  "color": {
+    "teal": {
+      "$type": "color",
+      "$value": "#2C645E",
+      "$description": "BiolifeX Teal · Primary brand color. The X-Helix mark, key UI accents, pattern ink on light."
+    },
+    "obsidian": {
+      "$type": "color",
+      "$value": "#12191C",
+      "$description": "Obsidian · Wordmark, headlines, body text, premium dark packaging."
+    },
+    "deep-lab": {
+      "$type": "color",
+      "$value": "#0E1417",
+      "$description": "Deep Lab · Darkest surface for heroes, cartons and covers."
+    },
+    "helix-mint": {
+      "$type": "color",
+      "$value": "#5FB3A3",
+      "$description": "Helix Mint · The mark on dark surfaces, small labels on Obsidian, focus states."
+    },
+    "vial-teal": {
+      "$type": "color",
+      "$value": "#3F8A7E",
+      "$description": "Vial Teal · Pattern ink on Obsidian, embroidery thread, charts."
+    },
+    "clinical-white": {
+      "$type": "color",
+      "$value": "#F6F8F7",
+      "$description": "Clinical White · Default page and label paper. Never pure grey."
+    },
+    "frost": {
+      "$type": "color",
+      "$value": "#E3ECEA",
+      "$description": "Frost · Panels, table stripes, frosted-glass tint."
+    },
+    "steel": {
+      "$type": "color",
+      "$value": "#5B6676",
+      "$description": "Steel · Secondary text, captions, compliance lines."
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Inter",
+        "system-ui",
+        "-apple-system",
+        "Segoe UI",
+        "Roboto",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "mono": {
+      "$type": "fontFamily",
+      "$value": [
+        "JetBrains Mono",
+        "ui-monospace",
+        "SFMono-Regular",
+        "Menlo",
+        "monospace"
+      ]
+    }
+  },
+  "fontWeight": {
+    "regular": {
+      "$type": "fontWeight",
+      "$value": 400
+    },
+    "medium": {
+      "$type": "fontWeight",
+      "$value": 500
+    },
+    "semibold": {
+      "$type": "fontWeight",
+      "$value": 600
+    },
+    "bold": {
+      "$type": "fontWeight",
+      "$value": 700
+    },
+    "black": {
+      "$type": "fontWeight",
+      "$value": 800
+    }
+  },
+  "fontSize": {
+    "display": {
+      "$type": "dimension",
+      "$value": "72px"
+    },
+    "h1": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "h2": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "h3": {
+      "$type": "dimension",
+      "$value": "22px"
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "small": {
+      "$type": "dimension",
+      "$value": "13px"
+    },
+    "label": {
+      "$type": "dimension",
+      "$value": "11px"
+    }
+  },
+  "letterSpacing": {
+    "display": {
+      "$type": "dimension",
+      "$value": "-0.04em"
+    },
+    "heading": {
+      "$type": "dimension",
+      "$value": "-0.025em"
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": "0em"
+    },
+    "label": {
+      "$type": "dimension",
+      "$value": "0.2em"
+    }
+  },
+  "radius": {
+    "sm": {
+      "$type": "dimension",
+      "$value": "6px"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "999px"
+    }
+  },
+  "space": {
+    "1": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "2": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "3": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "4": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "5": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "6": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "7": {
+      "$type": "dimension",
+      "$value": "48px"
+    },
+    "8": {
+      "$type": "dimension",
+      "$value": "64px"
+    },
+    "9": {
+      "$type": "dimension",
+      "$value": "96px"
+    },
+    "10": {
+      "$type": "dimension",
+      "$value": "128px"
+    }
+  },
+  "logo": {
+    "clearspace": {
+      "$type": "dimension",
+      "$value": "0.5x mark height"
+    },
+    "minWidthLockupDigital": {
+      "$type": "dimension",
+      "$value": "120px"
+    },
+    "minWidthMarkDigital": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "minWidthLockupPrint": {
+      "$type": "dimension",
+      "$value": "30mm"
+    },
+    "minWidthMarkPrint": {
+      "$type": "dimension",
+      "$value": "6mm"
+    }
+  }
+}
